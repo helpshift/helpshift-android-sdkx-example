@@ -110,7 +110,7 @@
     </string-array>
 
     <string-array name="ciftypes">
-        <item>Type...</item>
+        <item>NULL</item>
         <item>singleline</item>
         <item>multiline</item>
         <item>number</item>
@@ -159,5 +159,12 @@
         <item>app_status</item>
         <item>city</item>
         <item>lifetime_value</item>
+        <item>last_90d_spend</item>
+        <item>count_transactions_90d</item>
+        <item>count_transactions_lifetime</item>
+        <item>count_refunds_90d</item>
+        <item>iap_views_since_last_purchase</item>
+        <item>last_purchase_date</item>
+        <item>last_login_date</item>
     </string-array>
 </resources>
