@@ -29,7 +29,7 @@
                 <data android:scheme="myscheme" android:host="example.com" />
             </intent-filter>
         </activity>
-        <activity android:name="com.helpshift.liteyagami.MainActivity"
+        <activity android:name="com.helpshift.liteyagami.MainActivityKotlin"
             android:launchMode="singleTop"
             android:theme="@style/Helpshift.SDK.Demo.Theme"
             android:exported="true">
@@ -39,15 +39,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name="com.helpshift.liteyagami.user.LoginActivity"
-            android:label="Login"
-            android:theme="@style/Helpshift.SDK.Demo.Theme">
-        </activity>
-        <activity
-            android:name="com.helpshift.liteyagami.user.UserWithIdentityActivity"
-            android:label="User Identity"
-            android:theme="@style/Helpshift.SDK.Demo.Theme">
+        <activity android:name="com.helpshift.liteyagami.ui.screens.mainScreen.HomeActivity"
+            android:launchMode="singleTop"
+            android:exported="true">
         </activity>
         <service
             android:name="com.helpshift.liteyagami.firebase.MyFirebaseMessagingService"
